@@ -44,13 +44,9 @@ project:
   #   - Numerical modelling
   #   - Electrical properties
   #   - Magnetic properties
-site:
-  template: article-theme
-  actions:
+  downloads:
     - title: poster
       url: presentation/capriotti_2022_eposter.pdf
-      static: true
-    # - title: slides
-    #   url: presentation/SLIDES-NAME.pdf
-    #   static: true
+site:
+  template: article-theme
   # domains: []
